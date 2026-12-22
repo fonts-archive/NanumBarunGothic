@@ -25,7 +25,7 @@
 ```css
 @font-face {
     font-family: 'Nanum Barun Gothic';
-    font-weight: 100;
+    font-weight: 200;
     font-style: normal;
     font-display: swap;
     src: url('https://cdn.jsdelivr.net/gh/fonts-archive/NanumBarunGothic/NanumBarunGothicUltraLight.woff2') format('woff2'),
